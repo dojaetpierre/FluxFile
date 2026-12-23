@@ -2,7 +2,7 @@
   "name": "fluxfile",
   "version": "1.0.0",
   "description": "Ultra-Fast File Compressor, Size Adjuster & 1-Click Format Converter",
-  "main": "dist-electron/main.js",
+  "main": "dist-electron/electron/main.js",
   "scripts": {
     "dev": "vite",
     "build:renderer": "vite build",
